@@ -1,0 +1,117 @@
+Metadata-Version: 2.4
+Name: mmpose
+Version: 1.3.2
+Summary: OpenMMLab Pose Estimation Toolbox and Benchmark.
+Home-page: https://github.com/open-mmlab/mmpose
+Author: MMPose Contributors
+Author-email: openmmlab@gmail.com
+License: Apache License 2.0
+Keywords: computer vision,pose estimation
+Classifier: Development Status :: 4 - Beta
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+License-File: LICENSE
+License-File: LICENSES.md
+Requires-Dist: chumpy
+Requires-Dist: json_tricks
+Requires-Dist: matplotlib
+Requires-Dist: munkres
+Requires-Dist: numpy
+Requires-Dist: opencv-python
+Requires-Dist: pillow
+Requires-Dist: scipy
+Requires-Dist: torchvision
+Requires-Dist: xtcocotools>=1.12
+Provides-Extra: all
+Requires-Dist: numpy; extra == "all"
+Requires-Dist: torch>=1.8; extra == "all"
+Requires-Dist: chumpy; extra == "all"
+Requires-Dist: json_tricks; extra == "all"
+Requires-Dist: matplotlib; extra == "all"
+Requires-Dist: munkres; extra == "all"
+Requires-Dist: numpy; extra == "all"
+Requires-Dist: opencv-python; extra == "all"
+Requires-Dist: pillow; extra == "all"
+Requires-Dist: scipy; extra == "all"
+Requires-Dist: torchvision; extra == "all"
+Requires-Dist: xtcocotools>=1.12; extra == "all"
+Requires-Dist: coverage; extra == "all"
+Requires-Dist: flake8; extra == "all"
+Requires-Dist: interrogate; extra == "all"
+Requires-Dist: isort==4.3.21; extra == "all"
+Requires-Dist: parameterized; extra == "all"
+Requires-Dist: pytest; extra == "all"
+Requires-Dist: pytest-runner; extra == "all"
+Requires-Dist: xdoctest>=0.10.0; extra == "all"
+Requires-Dist: yapf; extra == "all"
+Requires-Dist: requests; extra == "all"
+Provides-Extra: tests
+Requires-Dist: coverage; extra == "tests"
+Requires-Dist: flake8; extra == "tests"
+Requires-Dist: interrogate; extra == "tests"
+Requires-Dist: isort==4.3.21; extra == "tests"
+Requires-Dist: parameterized; extra == "tests"
+Requires-Dist: pytest; extra == "tests"
+Requires-Dist: pytest-runner; extra == "tests"
+Requires-Dist: xdoctest>=0.10.0; extra == "tests"
+Requires-Dist: yapf; extra == "tests"
+Provides-Extra: optional
+Requires-Dist: requests; extra == "optional"
+Provides-Extra: mim
+Requires-Dist: mmcv<3.0.0,>=2.0.0; extra == "mim"
+Requires-Dist: mmdet<3.3.0,>=3.0.0; extra == "mim"
+Requires-Dist: mmengine<1.0.0,>=0.4.0; extra == "mim"
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: license
+Dynamic: license-file
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# Pruned MMPose Runtime for VisionModel2
+
+This directory is a source-level subset of MMPose retained for the
+RTMPose-M Hand5 inference path used by VisionModel2.
+
+## Upstream
+
+- Project: OpenMMLab MMPose
+- Upstream commit: `759b39c13fea6ba094afc1fa932f51dc1b11cbf9`
+- License: Apache License 2.0
+
+The original license files are retained in this directory. This subset keeps
+the upstream copyright and license terms.
+
+## Retained
+
+- Top-down pose estimator and pose data preprocessor
+- RTMCCHead and required RTMCC/transformer utilities
+- SimCC codec and decoding utilities
+- KL discretization loss required by the model definition
+- Image loading, bounding-box transform, affine crop, and input packing
+- Pose data structures, registries, inference API, and required metrics helpers
+
+## Removed
+
+- Training and conversion tools
+- Dataset implementations and annotations
+- Tests, documentation, demos, and CI configuration
+- Unrelated model heads, losses, codecs, backbones, and pose tasks
+- 3D pose, whole-body, face, animal, and other non-Hand5 configurations
+
+The runnable model configurations are maintained at the project root in
+`configs/`. RTMDet-Nano Hand is supplied by the pinned MMDetection dependency;
+its project configuration is `configs/rtmdet_nano_hand.py`.

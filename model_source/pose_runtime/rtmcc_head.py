@@ -1,0 +1,1 @@
+../../third_party/mmpose-upstream/mmpose/models/heads/coord_cls_heads/rtmcc_head.py

@@ -1,0 +1,9 @@
+matplotlib==3.9.4
+mmcv==2.1.0
+mmdet==3.2.0
+mmengine==0.10.7
+numpy==2.0.2
+opencv-python==5.0.0.93
+scipy==1.13.1
+torch==2.8.0
+torchvision==0.23.0

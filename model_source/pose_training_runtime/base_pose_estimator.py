@@ -1,0 +1,1 @@
+../../third_party/mmpose-upstream/mmpose/models/pose_estimators/base.py

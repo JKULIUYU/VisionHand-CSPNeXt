@@ -1,0 +1,21 @@
+.DS_Store
+.venv-rtmpose/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+build/*
+!build/.gitkeep
+
+# Paper-figure workflow state is maintained locally and is not runtime code.
+figure-studio-runs/
+
+# Model weights are downloaded or copied locally and are not committed.
+checkpoints/*
+!checkpoints/.gitkeep
+
+# The pruned MMPose runtime is part of this repository so the retained
+# RTMCCHead/SimCC implementation can be studied and modified directly.
+third_party/xtcocoapi/

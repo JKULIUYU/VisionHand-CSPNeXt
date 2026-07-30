@@ -1,0 +1,1 @@
+../../third_party/mmpose-upstream/mmpose/codecs/simcc_label.py
